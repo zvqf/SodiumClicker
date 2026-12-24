@@ -1,2 +1,3 @@
 # SodiumClicker
-Autoclicker
+!! doesnt works !!
+(im fixing it)
